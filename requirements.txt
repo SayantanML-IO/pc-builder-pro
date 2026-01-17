@@ -1,0 +1,50 @@
+# --- Core Dependencies ---
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+python-dotenv==1.0.1
+sqlalchemy==2.0.30
+
+# --- Torch (for CUDA 12.1) & ML ---
+# Use --extra-index-url to ADD the PyTorch index, not replace the main one.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+
+# --- ML Models & Libs ---
+scikit-learn==1.4.2
+joblib==1.4.0
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0  # Sticking with CPU for FAISS index, as discussed
+deap==1.4.1
+# --- THIS IS THE FIX ---
+pandas==2.2.2
+numpy==1.26.4
+# --- END FIX ---
+
+
+# --- LLM Integration ---
+groq==0.8.0
+
+# --- UI & API Client ---
+streamlit==1.35.0
+plotly==5.21.0
+httpx==0.27.0  # Replaces 'requests'
+
+# --- Async Task Queue (for a later fix) ---
+celery==5.4.0
+redis==5.0.4
+
+# --- Database Migrations (for a later fix) ---
+alembic==1.13.1
+
+# --- Data/Dev ---
+networkx==3.3
+
+# --- Testing & Dev Tools ---
+pytest==8.2.0
+pytest-asyncio==0.23.6
+black==24.4.2
+flake8==7.0.0
+mypy==1.10.0

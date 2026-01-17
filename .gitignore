@@ -1,0 +1,23 @@
+# --- Secrets ---
+# Ignore all .env files
+.env
+*.env
+
+# --- Data ---
+# Ignore database files
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Python ---
+# Ignore virtual environment
+venv/
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
