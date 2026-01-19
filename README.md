@@ -22,7 +22,7 @@ An intelligent, AI-powered PC building assistant that uses Machine Learning to p
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/SayantanDe04/pc-builder-pro.git](https://github.com/SayantanDe04/pc-builder-pro.git)
+    git clone [https://github.com/SayantanML-IO/pc-builder-pro.git](https://github.com/SayantanML-IO/pc-builder-pro.git)
     cd pc-builder-pro
     ```
 
