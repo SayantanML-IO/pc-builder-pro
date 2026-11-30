@@ -2,7 +2,7 @@
 CRUD (Create, Read, Update, Delete) database operations.
 """
 from sqlalchemy.orm import Session
-from sqlalchemy import String
+from sqlalchemy import String, JSON
 from typing import Any # <-- NEW: Import 'Any' for type hinting
 from . import models, schemas
 from .constants import PerformanceTier
@@ -54,7 +54,7 @@ def get_components(db: Session, component_type: str, filters: dict, limit: int =
                 query = query.filter(column == value)
             
             # For JSON list types (like socket_support)
-            elif column.type.python_type == list:
+            elif isinstance(column.type, JSON):
                 # Use LIKE to query inside the JSON string.
                 # This works on SQLite, unlike .contains()
                 query = query.filter(column.cast(String).like(f'%"{value}"%'))
